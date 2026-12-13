@@ -42,7 +42,7 @@ The dashboard provides a comprehensive view of sales performance through interac
 - Order type and payment method analysis provide insights into sales patterns.
 
 ## 📷 Dashboard Preview
-![KFC Sales Analytics Dashboard] (KFC_Dashboard_Preview.png)
+![KFC Sales Analytics Dashboard](KFC_Dashboard_Preview.png)
 
 ## 📁 Project Files
 - Power BI Dashboard (.pbix)
@@ -50,7 +50,7 @@ The dashboard provides a comprehensive view of sales performance through interac
 - Dashboard Preview
 
 ## 👩‍💻 Author
-**Sai Kishori SM**
+**Saikishori SM**
 
-BCA Student | Aspiring Data Analyst
+BCA Student 
 
